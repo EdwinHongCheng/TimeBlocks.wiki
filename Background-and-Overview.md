@@ -1,1 +1,1 @@
-Touch-friendly mobile app for people to quickly and easily plan out their day! With TimeBlocks, users are able to drag and drop pre-defined tasks into time slots representing the hours of the day. Tasks are assigned colors representing the category defining it.
+Touch-friendly mobile app for people to quickly and easily plan out their day! With TimeBlocks, users are able to drag and drop pre-defined tasks into time slots representing the hours of the day. Tasks are assigned colors representing the category defining them.
